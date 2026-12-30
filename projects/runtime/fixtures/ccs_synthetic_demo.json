@@ -1,0 +1,140 @@
+{
+  "minimum_trials": 30,
+  "confidence_level": 0.95,
+  "outcomes": [
+    {
+      "route": "experience",
+      "task_class": "low-risk-factual",
+      "successes": 39,
+      "trials": 40
+    },
+    {
+      "route": "reasoning",
+      "task_class": "low-risk-factual",
+      "successes": 40,
+      "trials": 40
+    },
+    {
+      "route": "fixed-hybrid",
+      "task_class": "low-risk-factual",
+      "successes": 40,
+      "trials": 40
+    },
+    {
+      "route": "experience",
+      "task_class": "moderate-risk-analysis",
+      "successes": 35,
+      "trials": 40
+    },
+    {
+      "route": "reasoning",
+      "task_class": "moderate-risk-analysis",
+      "successes": 39,
+      "trials": 40
+    },
+    {
+      "route": "fixed-hybrid",
+      "task_class": "moderate-risk-analysis",
+      "successes": 38,
+      "trials": 40
+    },
+    {
+      "route": "experience",
+      "task_class": "high-impact-decision",
+      "successes": 31,
+      "trials": 40
+    },
+    {
+      "route": "reasoning",
+      "task_class": "high-impact-decision",
+      "successes": 39,
+      "trials": 40
+    },
+    {
+      "route": "fixed-hybrid",
+      "task_class": "high-impact-decision",
+      "successes": 38,
+      "trials": 40
+    }
+  ],
+  "scenarios": [
+    {
+      "task_class": "low-risk-factual",
+      "minimum_reliability": 0.85,
+      "error_impact": 5,
+      "note": "Illustrates choosing the cheaper experience route when every route clears the reliability floor.",
+      "candidates": [
+        {
+          "name": "experience",
+          "compute_cost": 0.3,
+          "latency_cost": 0.2,
+          "retrieval_cost": 0.2
+        },
+        {
+          "name": "reasoning",
+          "compute_cost": 1.6,
+          "latency_cost": 0.5,
+          "retrieval_cost": 0
+        },
+        {
+          "name": "fixed-hybrid",
+          "compute_cost": 1,
+          "latency_cost": 0.4,
+          "retrieval_cost": 0.2
+        }
+      ]
+    },
+    {
+      "task_class": "moderate-risk-analysis",
+      "minimum_reliability": 0.85,
+      "error_impact": 30,
+      "note": "Illustrates excluding experience when its calibrated lower bound misses the floor.",
+      "candidates": [
+        {
+          "name": "experience",
+          "compute_cost": 0.3,
+          "latency_cost": 0.2,
+          "retrieval_cost": 0.2
+        },
+        {
+          "name": "reasoning",
+          "compute_cost": 1.6,
+          "latency_cost": 0.5,
+          "retrieval_cost": 0
+        },
+        {
+          "name": "fixed-hybrid",
+          "compute_cost": 1,
+          "latency_cost": 0.4,
+          "retrieval_cost": 0.2
+        }
+      ]
+    },
+    {
+      "task_class": "high-impact-decision",
+      "minimum_reliability": 0.9,
+      "error_impact": 100,
+      "note": "Illustrates abstention when no route has sufficient calibrated evidence.",
+      "candidates": [
+        {
+          "name": "experience",
+          "compute_cost": 0.3,
+          "latency_cost": 0.2,
+          "retrieval_cost": 0.2
+        },
+        {
+          "name": "reasoning",
+          "compute_cost": 1.6,
+          "latency_cost": 0.5,
+          "retrieval_cost": 0
+        },
+        {
+          "name": "fixed-hybrid",
+          "compute_cost": 1,
+          "latency_cost": 0.4,
+          "retrieval_cost": 0.2
+        }
+      ]
+    }
+  ]
+}

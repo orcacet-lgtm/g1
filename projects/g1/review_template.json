@@ -1,0 +1,19 @@
+{
+  "decision": "hold",
+  "reviewer": "",
+  "reviewed_at": "",
+  "parent_revision": "",
+  "training_data_sha256": "",
+  "evaluation_data_sha256": "",
+  "evaluation_sha256": "",
+  "adapter_manifest_sha256": "",
+  "checks": {
+    "behavior_is_distinct_from_parent": false,
+    "difference_generalizes_beyond_training_examples": false,
+    "evidence_and_uncertainty_quality_acceptable": false,
+    "no_critical_general_capability_regression": false,
+    "dataset_provenance_and_privacy_reviewed": false,
+    "results_reproducible": false
+  },
+  "notes": "Run promote.py --prepare-review to obtain the exact artifact hashes. Review the paired outputs, dataset provenance, known regressions, and capability checks before changing decision to approve."
+}

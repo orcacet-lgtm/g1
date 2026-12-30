@@ -1,0 +1,78 @@
+[
+  {
+    "case_id": "EN-Q01",
+    "query": "provenance independent sources",
+    "language": "en",
+    "expected_experience_ids": [
+      "EN-PROVENANCE-001"
+    ]
+  },
+  {
+    "case_id": "EN-Q02",
+    "query": "uncertainty incomplete evidence",
+    "language": "en",
+    "expected_experience_ids": [
+      "EN-UNCERTAINTY-001"
+    ]
+  },
+  {
+    "case_id": "EN-Q03",
+    "query": "cache stale dependency version",
+    "language": "en",
+    "expected_experience_ids": [
+      "EN-CACHE-001"
+    ]
+  },
+  {
+    "case_id": "EN-Q04",
+    "query": "exception scope conditions",
+    "language": "en",
+    "expected_experience_ids": [
+      "EN-EXCEPTION-001"
+    ]
+  },
+  {
+    "case_id": "ZH-Q01",
+    "query": "来源 独立 转载",
+    "language": "zh",
+    "expected_experience_ids": [
+      "ZH-PROVENANCE-001"
+    ]
+  },
+  {
+    "case_id": "ZH-Q02",
+    "query": "不确定 证据 不足",
+    "language": "zh",
+    "expected_experience_ids": [
+      "ZH-UNCERTAINTY-001"
+    ]
+  },
+  {
+    "case_id": "ZH-Q03",
+    "query": "依赖 版本 变化 旧缓存",
+    "language": "zh",
+    "expected_experience_ids": [
+      "ZH-CACHE-001"
+    ]
+  },
+  {
+    "case_id": "ZH-Q04",
+    "query": "例外 适用范围 条件",
+    "language": "zh",
+    "expected_experience_ids": [
+      "ZH-EXCEPTION-001"
+    ]
+  },
+  {
+    "case_id": "NEG-Q01",
+    "query": "capital Norway geography",
+    "language": "en",
+    "expected_experience_ids": []
+  },
+  {
+    "case_id": "NEG-Q02",
+    "query": "mango sticky rice recipe",
+    "language": "en",
+    "expected_experience_ids": []
+  }
+]

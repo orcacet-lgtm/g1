@@ -1,0 +1,16 @@
+[
+  {
+    "case_id": "replace-with-stable-case-id",
+    "query": "A real query phrased as a user would ask it",
+    "language": "en",
+    "expected_experience_ids": [
+      "manually-reviewed-relevant-experience-id"
+    ]
+  },
+  {
+    "case_id": "negative-query-example",
+    "query": "A query for which no stored experience should be retrieved",
+    "language": "zh",
+    "expected_experience_ids": []
+  }
+]

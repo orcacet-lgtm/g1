@@ -1,0 +1,6 @@
+# Optional local model runtime dependencies. Install a CUDA-enabled PyTorch build separately if needed.
+transformers>=4.45,<5
+peft>=0.13,<1
+accelerate>=1,<2
+gradio>=5,<7
+safetensors>=0.4
